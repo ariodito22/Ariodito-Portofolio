@@ -1,39 +1,59 @@
-# Ariodito Umary | Data Analyst Portfolio
+# Hi, I'm Dito
 
-Personal portfolio showcasing my experience in business analytics,
-data visualization, financial analysis, and workflow automation.
+**Business Data Analyst | Information Systems Graduate**
+
+Based in Jakarta, Indonesia, I specialize in data analysis,
+reporting automation, and the development of analytical tools that
+support data driven decision making.
+
+[Portfolio](https://ariodito22.github.io/) ·
+[LinkedIn](https://www.linkedin.com/in/umaryariodito/)
+
+## Areas of Expertise
+
+- Business & Ecommerce Analytics
+- Financial Analysis & Reporting
+- Data Cleaning & Transformation
+- Data Visualization
+- Workflow Automation
+- Inventory & Sales Performance Analysis
+
+## Technical Skills
+
+| Category | Tools |
+|---|---|
+| Programming & Querying | SQL, Python (Basic) |
+| Data Analysis | Google Sheets, Microsoft Excel |
+| Automation | Google Apps Script |
+| Reporting | Google Slides, Microsoft PowerPoint |
+| Version Control | GitHub |
 
 ## Featured Projects
 
 ### NEO Profit Analysis
-Automated marketplace profitability analysis and financial reporting
-using Google Sheets and Google Apps Script.
+
+A spreadsheet based profitability analysis tool enhanced with
+Google Apps Script to automate marketplace data processing,
+financial calculations, and before and after performance reporting.
 
 ### Clearance Tracker
-An analytical tool for monitoring inventory clearance, order
-cancellations, returns, and SKU performance across marketplaces.
 
-Project demonstrations use illustrative data to protect
-confidential business information.
+A multi marketplace analytics tool that integrates Shopee and
+TikTok Shop data to monitor inventory clearance, sales performance,
+order cancellations, and returns.
 
-## Technical Skills
+Explore both projects on my
+[portfolio website](https://ariodito22.github.io/Ariodito-Portofolio).
 
-- SQL
-- Python
-- Microsoft Excel
-- Google Sheets
-- Google Apps Script
-- Data Analysis & Visualization
-- Business Intelligence
+## Education & Certification
 
-## Website Stack
+- **Universitas Gunadarma**
+  Bachelor's Degree in Information Systems (2021–2025)
+  GPA: 3.80/4.00
 
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
+- **BNSP Certified Data Analyst** (2025)
 
 ## Connect with Me
 
-- [Portfolio](https://ariodito22.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/umaryariodito/)
+[LinkedIn](https://www.linkedin.com/in/umaryariodito/) |
+[Email](umaryariodito@gmail.com)
