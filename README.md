@@ -1,7 +1,39 @@
-# Ariodito Umary — Portfolio V4
+# Ariodito Umary | Data Analyst Portfolio
 
-A light, minimal alternative to V3 inspired by Apple's visual simplicity. Open index.html with the assets folder next to it, or use the single-file HTML preview. No build step or internet access is needed to view the page or use the project demos. Email and LinkedIn require a configured mail app or an internet connection, respectively.
+Personal portfolio showcasing my experience in business analytics,
+data visualization, financial analysis, and workflow automation.
 
-Email links use mailto:umaryariodito@gmail.com. The displayed label is “Email”. The LinkedIn icon links to https://www.linkedin.com/in/umaryariodito in a new tab.
+## Featured Projects
 
-The site has not been deployed. Before publishing, review the CV and aggregate employer metrics for public disclosure. The email address is hidden in the visible page copy but remains in the link destination. Both workbook previews use illustrative data in a recreated layout. The six PNG logo assets are retained from V3, including the reconstructed Kojie-San from the supplied reference, reconstructed Plenty & See-U, Chielo, Daiichi and Reé Derma; Scholl uses the source image's original alpha channel.
+### NEO Profit Analysis
+Automated marketplace profitability analysis and financial reporting
+using Google Sheets and Google Apps Script.
+
+### Clearance Tracker
+An analytical tool for monitoring inventory clearance, order
+cancellations, returns, and SKU performance across marketplaces.
+
+Project demonstrations use illustrative data to protect
+confidential business information.
+
+## Technical Skills
+
+- SQL
+- Python
+- Microsoft Excel
+- Google Sheets
+- Google Apps Script
+- Data Analysis & Visualization
+- Business Intelligence
+
+## Website Stack
+
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
+
+## Connect with Me
+
+- [Portfolio](https://ariodito22.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/umaryariodito/)
