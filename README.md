@@ -25,8 +25,7 @@ support data driven decision making.
 | Programming & Querying | SQL, Python (Basic) |
 | Data Analysis | Google Sheets, Microsoft Excel |
 | Automation | Google Apps Script |
-| Reporting | Google Slides, Microsoft PowerPoint |
-| Version Control | GitHub |
+| Reporting | Google Slides, Microsoft PowerPoint, Power BI |
 
 ## Featured Projects
 
